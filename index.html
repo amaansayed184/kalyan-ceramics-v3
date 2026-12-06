@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalyan Ceramics — Tile Studio in Kalyan West</title>
+  <meta name="description" content="A working tile library on Murbad Road, Kalyan West. Marble, porcelain, terrazzo and ceramic for homes across Kalyan, Dombivli and Thane. Full-size samples to borrow, honest quantities, delivery in 48 hours.">
+  <meta name="theme-color" content="#1B3A31">
+  <link rel="canonical" href="https://kalyan-ceramics.example/v2/"><!-- REPLACE: real domain -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kalyan Ceramics">
+  <meta property="og:title" content="Kalyan Ceramics — Rooms begin with the right surface">
+  <meta property="og:description" content="400+ tiles, slabs and finishes in a working studio on Murbad Road, Kalyan West. Borrow full-size samples before you commit.">
+  <meta property="og:url" content="https://kalyan-ceramics.example/v2/"><!-- REPLACE: real domain -->
+  <meta property="og:image" content="assets/img/og.jpg"><!-- REPLACE: absolute 1200×630 URL -->
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/style.css?v=9">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeGoodsStore",
+    "name": "Kalyan Ceramics",
+    "description": "Tile, slab and sanitaryware studio in Kalyan West, Maharashtra.",
+    "url": "https://kalyan-ceramics.example/v2/",
+    "image": "https://kalyan-ceramics.example/v2/assets/img/og.jpg",
+    "telephone": "+91-98765-43210",
+    "priceRange": "₹₹",
+    "currenciesAccepted": "INR",
+    "paymentAccepted": "Cash, UPI, Credit Card, Bank Transfer",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Murbad Road, near Suchak Naka",
+      "addressLocality": "Kalyan West",
+      "addressRegion": "Maharashtra",
+      "postalCode": "421301",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:30",
+        "closes": "20:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "11:00",
+        "closes": "18:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <div class="shell topbar__inner">
+      <p class="topbar__item">Murbad Road, Kalyan West 421301</p>
+      <p class="topbar__item topbar__item--hours">Tue–Sun · 10:30–8:30 <span aria-hidden="true">·</span> Monday closed</p>
+      <a class="topbar__phone" href="tel:+919876543210">+91 98765 43210</a>
+    </div>
+  </div>
+
+  <header class="head" id="siteHead">
+    <div class="shell head__inner">
+      <a class="brand" href="#top" aria-label="Kalyan Ceramics — home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="13" height="13" fill="currentColor"/>
+          <rect x="18" y="1" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <rect x="1" y="18" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <rect x="18.7" y="18.7" width="12.6" height="12.6" fill="#B4664A"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Kalyan Ceramics</span>
+          <span class="brand__sub">Tile studio · Kalyan West</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#collections">Collections</a>
+        <a href="#projects">Projects</a>
+        <a href="#studio">The studio</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <a class="btn btn--dark head__cta" href="#contact">Book a visit</a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i></span>
+        <span class="menu-btn__label">Menu</span>
+      </button>
+    </div>
+
+    <div class="menu" id="menu" aria-hidden="true" inert>
+      <div class="shell menu__top">
+        <span class="menu__label">Kalyan Ceramics</span>
+        <button class="menu__close" id="menuClose" type="button" aria-label="Close menu">Close <span aria-hidden="true">✕</span></button>
+      </div>
+      <nav class="menu__nav shell" aria-label="Mobile">
+        <a href="#collections"><span>Collections</span><small>400+ surfaces</small></a>
+        <a href="#projects"><span>Projects</span><small>Recent rooms</small></a>
+        <a href="#studio"><span>The studio</span><small>Since 1994</small></a>
+        <a href="#visit"><span>Visit</span><small>Murbad Road</small></a>
+        <a href="#contact"><span>Book a visit</span><small>We reply in a day</small></a>
+      </nav>
+      <div class="shell menu__foot">
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <p>Tue–Sun, 10:30–8:30 · Monday closed</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top">
+      <div class="shell hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__line" aria-hidden="true"></span>Kalyan West · Since 1994</p>
+          <h1 class="hero__title" data-reveal>Rooms begin with the right <em>surface.</em></h1>
+          <p class="hero__lede" data-reveal>A working library of 400+ tiles, slabs and finishes — chosen for Indian kitchens, the Mumbai monsoon and the light in your actual room.</p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--cream" href="#collections">Explore the library <span aria-hidden="true">→</span></a>
+            <a class="link-arrow link-arrow--light" href="#visit">Visit the studio <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="hero__stats" data-reveal>
+            <div><dt>Surfaces in stock</dt><dd>400+</dd></div>
+            <div><dt>Square feet of display</dt><dd>6,000</dd></div>
+            <div><dt>Generations behind the counter</dt><dd>3</dd></div>
+          </dl>
+        </div>
+
+        <figure class="hero__media" data-reveal>
+          <div class="hero__frame">
+            <img src="assets/img/hero.jpg" width="1000" height="1250" alt="Slate-tiled bathroom with a freestanding stone bath, dark walls and a warm pendant light" fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="hero__caption">
+            <span>Slate &amp; basalt</span>
+            Honed porcelain · 600×600 · principal bath
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== BRANDS ============================== -->
+    <section class="brands" aria-label="Brands stocked">
+      <div class="shell brands__inner">
+        <p class="brands__label">On the floor</p>
+        <!-- REPLACE: confirm authorised dealers before publishing -->
+        <ul class="brands__list">
+          <li>Kajaria</li>
+          <li>Somany</li>
+          <li>Nitco</li>
+          <li>Johnson</li>
+          <li>Jaquar</li>
+          <li>Kohler</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== STUDIO ============================== -->
+    <section class="section studio" id="studio">
+      <div class="shell split">
+        <figure class="media" data-reveal>
+          <img src="assets/img/studio.jpg" width="900" height="1124" alt="Warm living room with oak shelving, plants and a framed black-and-white photograph" loading="lazy" decoding="async">
+          <figcaption>Oak, lime plaster and stone, living together.</figcaption>
+        </figure>
+
+        <div class="prose" data-reveal>
+          <p class="eyebrow">01 — The studio</p>
+          <h2 class="h2">A tile library,<br>not a warehouse.</h2>
+          <p class="prose__lede">A four-inch sample lies about colour. We keep full-size boards of everything we sell — because a tile changes at 4pm, and again under a warm bulb.</p>
+          <p>Bring your plan, a paint swatch, or a photograph of the room at the hour you actually use it. We'll pull the boards that share an undertone, then leave you alone with them for as long as you need.</p>
+          <ul class="ticks">
+            <li>Full-size boards to borrow for 48 hours</li>
+            <li>Quantity take-offs with wastage built in</li>
+            <li>Delivery across Kalyan, Dombivli, Thane &amp; Bhiwandi</li>
+          </ul>
+          <p class="signature">— The Mehta family</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== COLLECTIONS ============================== -->
+    <section class="section collections" id="collections">
+      <div class="shell">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">02 — Surfaces</p>
+            <h2 class="h2">Six families,<br>endlessly combined.</h2>
+          </div>
+          <p class="section-head__note">Prices are per square foot, inclusive of GST, for the current stock lot. Sizes are nominal — we confirm the batch before you order. <!-- REPLACE: live rate card --></p>
+        </header>
+
+        <div class="grid-cards">
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/img/col-marble.jpg" width="800" height="1000" alt="White marble bathroom wall with two brass-framed round mirrors" loading="lazy" decoding="async">
+              <span class="card__tag">Wall &amp; floor</span>
+            </div>
+            <div class="card__body">
+              <h3>Carrara &amp; Statuario</h3>
+              <p class="card__spec">Honed marble · 600×1200 mm</p>
+              <p class="card__price">from ₹185 <span>/ sq ft</span></p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/img/col-subway.jpg" width="800" height="1000" alt="White subway-tiled shower with a marble vanity and hexagon floor tiles" loading="lazy" decoding="async">
+              <span class="card__tag">Bath</span>
+            </div>
+            <div class="card__body">
+              <h3>Subway &amp; Hex</h3>
+              <p class="card__spec">Glazed ceramic · 75×300 mm</p>
+              <p class="card__price">from ₹72 <span>/ sq ft</span></p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/img/col-checker.jpg" width="800" height="1000" alt="Black and white checkerboard floor with a pedestal basin in a bright bathroom" loading="lazy" decoding="async">
+              <span class="card__tag">Floor</span>
+            </div>
+            <div class="card__body">
+              <h3>Checkerboard</h3>
+              <p class="card__spec">Matte vitrified · 300×300 mm</p>
+              <p class="card__price">from ₹64 <span>/ sq ft</span></p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/img/col-slate.jpg" width="800" height="1000" alt="Grey tiled bathroom with a freestanding white bath and large windows" loading="lazy" decoding="async">
+              <span class="card__tag">Wet areas</span>
+            </div>
+            <div class="card__body">
+              <h3>Slate &amp; Basalt</h3>
+              <p class="card__spec">Rectified porcelain · 600×600 mm</p>
+              <p class="card__price">from ₹98 <span>/ sq ft</span></p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/img/col-stone.jpg" width="800" height="1000" alt="White kitchen with a marble backsplash, brass handles and a large island" loading="lazy" decoding="async">
+              <span class="card__tag">Kitchen</span>
+            </div>
+            <div class="card__body">
+              <h3>Marble &amp; Quartz</h3>
+              <p class="card__spec">Engineered stone · 20 mm</p>
+              <p class="card__price">from ₹240 <span>/ sq ft</span></p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__media">
+              <img src="assets/img/col-wood.jpg" width="800" height="1000" alt="Bedroom with a geometric oak-slat feature wall and walnut door" loading="lazy" decoding="async">
+              <span class="card__tag">Feature walls</span>
+            </div>
+            <div class="card__body">
+              <h3>Oak &amp; Fluted</h3>
+              <p class="card__spec">Veneered wall panels · 2400×600 mm</p>
+              <p class="card__price">from ₹130 <span>/ sq ft</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== QUOTE BAND ============================== -->
+    <section class="quote-band">
+      <div class="shell quote-band__inner" data-reveal>
+        <p class="eyebrow eyebrow--light">A note from the floor</p>
+        <blockquote>A tile doesn't look the same at noon and at seven. That's why we lend samples, <em>not photographs.</em></blockquote>
+        <div class="quote-band__foot">
+          <p>— Meera Mehta, second generation</p>
+          <a class="link-arrow link-arrow--light" href="#contact">Reserve a sample box <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section class="section projects" id="projects">
+      <div class="shell">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">03 — Recent rooms</p>
+            <h2 class="h2">Finished, grouted,<br>lived in.</h2>
+          </div>
+          <p class="section-head__note">A few briefs we measured and supplied this year. Names changed; addresses kept vague on purpose.</p>
+        </header>
+
+        <div class="projects__grid">
+          <article class="project" data-reveal>
+            <a class="project__media" href="#contact" aria-label="Ask about a similar full-home project">
+              <img src="assets/img/project-kalyan.jpg" width="1200" height="800" alt="Sunlit living room with oak flooring, linen sofa and garden doors" loading="lazy" decoding="async">
+              <span class="project__arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>2025</span><span>Kalyan West</span></div>
+              <h3>A 2BHK, start to skirting</h3>
+              <p>1,150 sq ft of 600×600 vitrified, a kitchen backsplash in glazed zellige, and a bathroom that had to survive two teenagers.</p>
+              <ul class="tags"><li>Vitrified</li><li>Zellige</li><li>Anti-skid</li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-reveal>
+            <a class="project__media" href="#contact" aria-label="Ask about a similar exterior project">
+              <img src="assets/img/project-dombivli.jpg" width="1200" height="800" alt="Modern two-storey house at dusk with warm interior lights and a paved drive" loading="lazy" decoding="async">
+              <span class="project__arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>2024</span><span>Dombivli</span></div>
+              <h3>A row house that faces the rain</h3>
+              <p>Exterior cladding in slate porcelain, a terrace laid to fall, and anti-skid tiles chosen after one monsoon of testing.</p>
+              <ul class="tags"><li>Exterior</li><li>Terrace</li><li>R11 rated</li></ul>
+            </div>
+          </article>
+
+          <article class="project" data-reveal>
+            <a class="project__media" href="#contact" aria-label="Ask about a similar open-plan project">
+              <img src="assets/img/project-thane.jpg" width="1200" height="800" alt="Open-plan living room and kitchen with timber wall, stone fireplace and pale oak floor" loading="lazy" decoding="async">
+              <span class="project__arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>2024</span><span>Thane</span></div>
+              <h3>One floor, three rooms</h3>
+              <p>Oak-look plank through the living and dining, a honed marble island, and a grout line that runs the whole length without a step.</p>
+              <ul class="tags"><li>Plank</li><li>Honed marble</li><li>Large format</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROCESS ============================== -->
+    <section class="section process" id="process">
+      <div class="shell">
+        <header class="section-head section-head--tight" data-reveal>
+          <div>
+            <p class="eyebrow">04 — How we work</p>
+            <h2 class="h2">From first sample<br>to final grout.</h2>
+          </div>
+          <p class="section-head__note">No packages, no surprise line items. You'll know the tile, the adhesive and the wastage before anything is ordered.</p>
+        </header>
+
+        <ol class="steps">
+          <li data-reveal>
+            <span class="steps__num">01</span>
+            <h3>Shortlist</h3>
+            <p>Bring a plan or a photograph. We pull boards in the right undertone and send you home with three to live with for two days.</p>
+            <p class="steps__foot">45 minutes · no appointment needed</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__num">02</span>
+            <h3>Quantify</h3>
+            <p>We measure the room, add 8–10% for cuts and breakage, and put the order in writing — tile, adhesive, spacers and grout.</p>
+            <p class="steps__foot">Site visit within 3 working days</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__num">03</span>
+            <h3>Deliver &amp; fit</h3>
+            <p>Delivery inside 48 hours across Kalyan, Dombivli and Thane. Our applicators handle layout, levelling and the last row you'll never see.</p>
+            <p class="steps__foot">Installation quoted per room</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== VISIT ============================== -->
+    <section class="section visit" id="visit">
+      <div class="shell split split--reverse">
+        <figure class="media" data-reveal>
+          <img src="assets/img/visit.jpg" width="900" height="1124" alt="Bathroom vanity display with a pale marble counter, brass taps and two round mirrors" loading="lazy" decoding="async">
+          <figcaption>The vanity wall, first floor. Open to walk around.</figcaption>
+        </figure>
+
+        <div class="visit__body" data-reveal>
+          <p class="eyebrow">05 — Visit</p>
+          <h2 class="h2">Come see it<br>in daylight.</h2>
+          <p class="visit__lede">The showroom faces north, so the light is honest. Park in the compound; the chai is on us.</p>
+
+          <address class="visit__address">
+            Kalyan Ceramics<br>
+            Murbad Road, near Suchak Naka<br>
+            Kalyan West, Maharashtra 421301
+          </address>
+
+          <dl class="hours">
+            <div><dt>Monday</dt><dd>Closed</dd></div>
+            <div><dt>Tuesday – Saturday</dt><dd>10:30 – 20:30</dd></div>
+            <div><dt>Sunday</dt><dd>11:00 – 18:00</dd></div>
+          </dl>
+
+          <div class="visit__actions">
+            <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Murbad+Road+Kalyan+West+Maharashtra" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--ghost" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+          </div>
+          <p class="visit__call">Or call <a href="tel:+919876543210">+91 98765 43210</a> — a person answers, not a menu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TESTIMONIALS ============================== -->
+    <section class="section testimonials" aria-labelledby="testiTitle">
+      <div class="shell">
+        <header class="section-head section-head--tight" data-reveal>
+          <div>
+            <p class="eyebrow">06 — After the grout dries</p>
+            <h2 class="h2" id="testiTitle">What people tell us later.</h2>
+          </div>
+          <p class="section-head__note">Reviews collected over WhatsApp and Google, with permission. <!-- REPLACE: real reviews --></p>
+        </header>
+
+        <div class="quotes">
+          <figure class="quote-card" data-reveal>
+            <blockquote>“We changed the bathroom tile three times. Nobody sighed once. The third sample is the one we built with — and it still looks right in the monsoon.”</blockquote>
+            <figcaption><strong>Rohit &amp; Sneha Kulkarni</strong><span>3BHK · Kalyan West</span></figcaption>
+          </figure>
+          <figure class="quote-card" data-reveal>
+            <blockquote>“They measured the kitchen twice, then talked me out of the cheaper tile because the glaze would craze near the hob. Two years on, it hasn't.”</blockquote>
+            <figcaption><strong>Farida Shaikh</strong><span>Kitchen renovation · Dombivli</span></figcaption>
+          </figure>
+          <figure class="quote-card" data-reveal>
+            <blockquote>“Delivery landed on a Sunday morning, exactly when they said. The driver waited while we checked every box for shade variation.”</blockquote>
+            <figcaption><strong>Nikhil Pradhan</strong><span>Duplex · Thane</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section class="section faq" aria-labelledby="faqTitle">
+      <div class="shell faq__grid">
+        <div class="faq__intro" data-reveal>
+          <p class="eyebrow">07 — Practical things</p>
+          <h2 class="h2" id="faqTitle">Before you<br>ask.</h2>
+          <p>If your question isn't here, call the showroom. You'll get someone who has actually laid tile.</p>
+          <a class="link-arrow" href="tel:+919876543210">+91 98765 43210 <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="faq__list" data-reveal>
+          <details>
+            <summary>Can I take a tile home before ordering?</summary>
+            <p>Yes. Full-size boards go out for 48 hours against a refundable ₹500 deposit per board. Bring them back clean and the deposit comes straight back — no receipt gymnastics.</p>
+          </details>
+          <details>
+            <summary>Do you deliver outside Kalyan?</summary>
+            <p>Kalyan, Dombivli, Thane, Bhiwandi and Navi Mumbai are on our own route. Beyond that we arrange transport at actual cost and share the driver's number once it leaves.</p>
+          </details>
+          <details>
+            <summary>Do you install as well?</summary>
+            <p>We do, through applicators we've worked with for years. Installation is quoted per room after a site visit — levelling, layout, skirting and grouting included. We don't hand the job to an unknown crew.</p>
+          </details>
+          <details>
+            <summary>What if I order too much?</summary>
+            <p>Unopened full boxes from the same batch can be returned within 15 days, less transport. Cut, laid or soaked tile can't go back on the shelf.</p>
+          </details>
+          <details>
+            <summary>Do you work with architects and contractors?</summary>
+            <p>Regularly. There's a trade desk with sample boxes, batch reservations and site coordination. Ask for it when you call.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="contact" id="contact">
+      <div class="shell contact__grid">
+        <div class="contact__intro" data-reveal>
+          <p class="eyebrow eyebrow--light">08 — Start here</p>
+          <h2 class="h2">Tell us about<br>the room.</h2>
+          <p class="contact__lede">Send the rough size and what you're replacing. We'll reply with a shortlist and an honest range — not a catalogue dump.</p>
+
+          <ul class="contact__list">
+            <li><span>Call</span><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">Message the showroom</a></li>
+            <li><span>Email</span><a href="mailto:hello@kalyanceramics.example">hello@kalyanceramics.example</a><!-- REPLACE --></li>
+          </ul>
+        </div>
+
+        <form class="form" id="enquiryForm" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <p class="field__error" id="nameError" hidden>Please tell us your name.</p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91" required>
+              <p class="field__error" id="phoneError" hidden>Please enter a number we can reach.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="project">What are you working on?</label>
+            <select id="project" name="project">
+              <option>Bathroom</option>
+              <option>Kitchen</option>
+              <option>Full home</option>
+              <option>Exterior or terrace</option>
+              <option>Commercial space</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Anything we should know? <span>(optional)</span></label>
+            <textarea id="message" name="message" rows="4" placeholder="Rough size, the room, the look you're after…"></textarea>
+          </div>
+
+          <button class="btn btn--clay form__submit" type="submit">Request a callback <span aria-hidden="true">→</span></button>
+          <p class="form__note">We reply within one working day. Your number stays with us.</p>
+          <!-- REPLACE: connect this form to a real endpoint before launch -->
+          <p class="form__success" id="formSuccess" role="status" hidden>Thank you — we have your note. Someone from the showroom will call within a working day.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="shell foot__top">
+      <p class="foot__wordmark">Kalyan Ceramics</p>
+      <p class="foot__tag">Tile studio · Murbad Road · Since 1994</p>
+    </div>
+
+    <div class="shell foot__grid">
+      <div>
+        <p class="foot__label">Explore</p>
+        <ul>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#studio">The studio</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot__label">Visit</p>
+        <address>Murbad Road, near Suchak Naka<br>Kalyan West, Maharashtra 421301</address>
+        <p class="foot__hours">Tue–Sat 10:30–20:30<br>Sun 11:00–18:00 · Mon closed</p>
+      </div>
+      <div>
+        <p class="foot__label">Contact</p>
+        <ul>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@kalyanceramics.example">hello@kalyanceramics.example</a></li>
+          <li><a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot__label">Good to know</p>
+        <p class="foot__hours">Samples on loan for 48 hours.<br>Delivery in 48 hours, locally.</p>
+        <a class="foot__top-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+
+    <div class="shell foot__bottom">
+      <p>© <span id="year">2026</span> Kalyan Ceramics · GSTIN 27XXXXXXXXXXX <!-- REPLACE --></p>
+      <p class="foot__credit">Photography via Unsplash &amp; Pexels · Site by Studio REPLACE <!-- REPLACE --></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js?v=9" defer></script>
+</body>
+</html>
